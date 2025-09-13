@@ -1,0 +1,95 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.section-test {
+  @include media(to-desktop) {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}
+
+.test-list {
+  display: flex;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+
+  @include media(desktop) {
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.test-item-wrapper {
+  padding: 2px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #010511 0%, #384b6a 100%);
+  display: inline-block;
+
+  @include media(to-desktop) {
+    width: 346px;
+  }
+
+  @include media(desktop) {
+    width: 393px;
+  }
+}
+
+.test-item {
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  background-color: #010511;
+
+  @include media(to-desktop) {
+    width: 343px;
+    padding: 12px;
+  }
+
+  @include media(desktop) {
+    width: 390px;
+    padding: 16px;
+  }
+}
+
+.test-text {
+  line-height: 140%;
+  color: #72e0ea;
+  font-weight: 400;
+
+  @include media(to-desktop) {
+    font-size: 12px;
+    margin: 8px;
+  }
+
+  @include media(desktop) {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+}
+
+.test-description {
+  font-weight: 275;
+  font-size: 12px;
+  line-height: 140%;
+  margin-bottom: 12px;
+}
+
+.test-name {
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 140%;
+  text-align: right;
+}

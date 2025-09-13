@@ -1,0 +1,130 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.career {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  @include media(to-desktop) {
+    padding-top: 64px;
+    padding-bottom: 127px;
+    background-image: url('/img/career/career-bg-mb.png');
+  }
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url('/img/career/career-bg-desk.png');
+
+    h2 {
+      text-align: end;
+    }
+  }
+}
+
+.career-container {
+  @include media(desktop) {
+    padding-left: 406px;
+  }
+}
+
+.career-text {
+  margin-bottom: 40px;
+  font-weight: 275;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    font-size: 24px;
+    text-align: center;
+    width: 262px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @include media(desktop) {
+    font-size: 32px;
+    text-align: right;
+  }
+}
+
+.career-wrapper {
+  display: flex;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  @include media(desktop) {
+    gap: 230px;
+  }
+}
+
+.career-list-name {
+  color: #72e0ea;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    margin-bottom: 16px;
+  }
+
+  @include media(desktop) {
+    margin-bottom: 32px;
+  }
+}
+
+.name-two {
+  @include media(to-desktop) {
+    text-align: end;
+  }
+}
+
+.career-list {
+  display: flex;
+  flex-direction: column;
+
+  @include media(to-desktop) {
+    gap: 12px;
+  }
+
+  @include media(desktop) {
+    gap: 16px;
+  }
+}
+
+.list-two {
+  @include media(to-desktop) {
+    text-align: end;
+  }
+}
+
+.career-item {
+  font-weight: 300;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    font-size: 14px;
+  }
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+}
+
+.career-info {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    font-weight: 275;
+    font-size: 16px;
+    line-height: 140%;
+    margin-top: 24px;
+    margin-left: auto;
+    width: 508px;
+  }
+}

@@ -1,0 +1,93 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.hero-section {
+  font-family: 'Orbitron', sans-serif;
+
+  @include media(to-desktop) {
+    padding-top: 112px;
+    padding-bottom: 76px;
+  }
+
+  @include media(desktop) {
+    padding-top: 145px;
+    padding-bottom: 55px;
+    background-repeat: no-repeat;
+    background-image: url('/img/hero/hero-bg-desk.png'),
+      linear-gradient(
+        250deg,
+        rgba(1, 14, 32, 0) 5.2%,
+        #010a1b 33.3%,
+        #010510 100%
+      );
+
+    background-size: cover, cover;
+    background-position: center 45px;
+  }
+}
+
+.hero-bg {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    height: 70px;
+    width: 100%;
+  }
+}
+
+.hero-span {
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 140%;
+  font-size: 16px;
+}
+
+.hero-img {
+  @include media(to-desktop) {
+    width: 373px;
+    height: 323px;
+    position: relative;
+    left: -15px;
+    margin-top: 32px;
+    margin-bottom: 40px;
+  }
+
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.hero-subtitle {
+  font-weight: 400;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+    letter-spacing: 0.02em;
+    text-align: right;
+  }
+
+  @include media(desktop) {
+    font-size: 32px;
+    letter-spacing: 0.04em;
+  }
+}
+
+.hero-text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    margin-top: 48px;
+    letter-spacing: 0.05em;
+  }
+
+  @include media(desktop) {
+    margin-top: 140px;
+    letter-spacing: 0.04em;
+    width: 483px;
+  }
+}

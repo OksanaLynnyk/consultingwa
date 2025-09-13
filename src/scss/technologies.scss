@@ -1,0 +1,114 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.technologies {
+  @include media(to-desktop) {
+    padding-top: 64px;
+    padding-bottom: 64px;
+
+    h2 {
+      width: 295px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    h2 {
+      margin-bottom: 64px;
+    }
+  }
+}
+
+.technologies-text {
+  font-weight: 275;
+  line-height: 140%;
+  text-align: center;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+    margin-bottom: 39px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+    margin-bottom: 48px;
+  }
+}
+
+.technologies-list {
+  display: flex;
+  margin: 0 auto;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+    gap: 24px;
+    width: 316px;
+  }
+
+  @include media(desktop) {
+    width: 1117px;
+    gap: 105px;
+  }
+}
+
+.technologies-item-wrapper {
+  padding: 2px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #010511 0%, #384b6a 100%);
+  display: inline-block;
+
+  @include media(to-desktop) {
+    width: 316px;
+    height: 199px;
+  }
+
+  @include media(desktop) {
+    width: 304px;
+    height: 202px;
+  }
+}
+
+.technologies-item {
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  height: 100%;
+  background-color: #010511;
+
+  @include media(to-desktop) {
+    width: 313px;
+  }
+
+  @include media(desktop) {
+    width: 300px;
+  }
+}
+
+.technologies-name {
+  font-weight: 400;
+  line-height: 140%;
+  color: #72e0ea;
+
+  @include media(to-desktop) {
+    margin-bottom: 4px;
+    font-size: 16px;
+  }
+
+  @include media(desktop) {
+    margin-bottom: 12px;
+    font-size: 16px;
+  }
+}
+
+.technologies-description {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 140%;
+}

@@ -1,0 +1,128 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.culture {
+  @include media(to-desktop) {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    overflow: hidden;
+  }
+
+  @include media(desktop) {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    background-image: url('/img/culture/culture-bg-desk.png');
+    background-repeat: no-repeat;
+    background-size: cover 383px;
+    background-position: center 80px;
+
+    h2 {
+      width: 100%;
+    }
+  }
+}
+
+.culture-container {
+  position: relative;
+
+  @include media(desktop) {
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.culture-img {
+  @include media(to-desktop) {
+    position: relative;
+    width: 375px;
+    height: 167px;
+    left: -16px;
+  }
+
+  @include media(desktop) {
+    display: none;
+  }
+}
+
+.culture-text {
+  font-weight: 250;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 7px;
+    width: 347px;
+  }
+
+  @include media(desktop) {
+    font-size: 30px;
+    margin-bottom: 65px;
+  }
+}
+
+.culture-list-name {
+  line-height: 140%;
+  font-weight: 275;
+  color: #72e0ea;
+
+  @include media(to-desktop) {
+    font-size: 20px;
+    margin-bottom: 24px;
+    margin-top: 16px;
+  }
+
+  @include media(desktop) {
+    font-size: 24px;
+    margin-bottom: 40px;
+  }
+}
+
+.culture-list {
+  list-style-type: disc;
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+
+  @include media(to-desktop) {
+    margin-bottom: 32px;
+    gap: 16px;
+  }
+
+  @include media(desktop) {
+    gap: 24px;
+  }
+}
+
+.culture-item {
+  font-weight: 300;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    font-size: 14px;
+  }
+
+  @include media(desktop) {
+    font-size: 16px;
+  }
+
+  &::marker {
+    color: #72e0ea;
+  }
+}
+
+.culture-text-small {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+
+  @include media(to-desktop) {
+    text-align: center;
+  }
+
+  @include media(desktop) {
+    position: absolute;
+    bottom: 0;
+    left: 80px;
+  }
+}

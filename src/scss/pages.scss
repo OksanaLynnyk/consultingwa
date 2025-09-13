@@ -1,0 +1,137 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.pages-section {
+  width: 100%;
+  background-color: #f2f1f8;
+  padding-bottom: 40px;
+  color: #010511;
+
+  @include media(to-desktop) {
+    padding-top: 34px;
+  }
+
+  @include media(desktop) {
+    padding-top: 56px;
+  }
+
+  h1 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 400;
+    line-height: 140%;
+
+    @include media(to-desktop) {
+      font-size: 32px;
+      letter-spacing: 0.02em;
+    }
+
+    @include media(desktop) {
+      font-size: 40px;
+      letter-spacing: 0.07em;
+    }
+  }
+
+  h2 {
+    margin-top: 20px;
+    margin-bottom: 16px;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 130%;
+  }
+
+  pre,
+  a,
+  li,
+  p {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 130%;
+  }
+
+  li {
+    &::marker {
+      font-size: 8px;
+    }
+  }
+
+  pre {
+    font-family: inherit;
+    white-space: pre-line;
+    margin: 0;
+  }
+
+  a {
+    display: inline;
+    word-wrap: break-word;
+    word-break: break-all;
+  }
+
+  ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+
+  .underline {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
+
+  .back-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 150%;
+    text-align: center;
+
+    @include media(to-desktop) {
+      margin-bottom: 41px;
+    }
+
+    @include media(desktop) {
+      margin-bottom: 24px;
+    }
+  }
+
+  .back {
+    stroke: #010511;
+    fill: transparent;
+    width: 24px;
+    height: 24px;
+  }
+
+  .pages-subtitle {
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+
+  .pages-subtitle-little {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 130%;
+    margin-top: 16px;
+    margin-bottom: 16px;
+  }
+}
+
+.pages-container {
+  margin: 0 auto;
+
+  @include media(to-desktop) {
+    width: 373px;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  @include media(desktop) {
+    width: 1442px;
+    padding-right: 190px;
+    padding-left: 190px;
+  }
+}
